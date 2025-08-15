@@ -1,8 +1,7 @@
 # UMich Dining Menu Scraper + Discord Alerts
 
 A Python tool that scrapes the University of Michigan dining hall menus and sends keyword-based alerts to Discord users.  
-Supports exporting menu data to JSON, CSV, and SQLite for further analysis. I will level with you though, I made this purely to 
-get lasagna.
+Supports exporting menu data to JSON, CSV, and SQLite for further analysis. I will level with you, though, I made this purely to get lasagna.
 
 ## Features
 - Scrapes weekly menus for all supported UMich dining halls
@@ -18,7 +17,7 @@ pip install -r requirements.txt
 |
 -> to create virtual env + install dependencies
 
-Create your own .env for DISCORD_TOKEN=your-bot-token-here
+Create your .env for DISCORD_TOKEN=your-bot-token-here
 
 Prepare folders with mkdir -p data logging
 
@@ -28,10 +27,9 @@ Then run the bot in interactive command mode. Commands include:
 !alerts remove soup
 !alerts clear
 
-Run the scraper manually w/ python3 main.py
+Run the scraper manually with/ python3 main.py
 
-Automate with cronAutomate with cron
-
+Automate with cron example:
 0 12 * * 1 /path/to/venv/bin/python /path/to/umich_dining/main.py >> /path/to/umich_dining/cron.out 2>&1
 
 ## Acknowledgements
